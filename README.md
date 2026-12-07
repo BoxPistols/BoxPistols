@@ -71,9 +71,9 @@ Product engineer in Tokyo. Frontend, design systems, and AI-assisted development
 <br><a href="https://kaze-ux.vercel.app/storybook/">Storybook</a> · MUI · Tailwind CSS · MCP
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/BoxPistols/design-md-docs"><img src="https://github.com/BoxPistols/design-md-docs/raw/main/sandbox/shots/a-compliant.png" alt="DESIGN.md に沿って作られた画面の例" width="100%"></a>
+<a href="https://github.com/BoxPistols/design-md-docs"><img src="assets/design-md.jpg" alt="同じカードを2通りに作った比較。左は DESIGN.md どおり、右は禁止事項をすべて入れたもの" width="100%"></a>
 <br><b><a href="https://github.com/BoxPistols/design-md-docs">design-md-docs</a></b>
-<br>DESIGN.md を置くと画面の出来がどこまで変わるのかを、実物74件で測った記録と書き方の手引き。測定スクリプトと再現手順つき
+<br>DESIGN.md を置くと画面の出来がどこまで変わるのかを、実物74件で測った記録と書き方の手引き。画像は左が DESIGN.md どおり、右が禁止事項をすべて入れた例。測定スクリプトと再現手順つき
 <br><a href="https://zenn.dev/ait/articles/google-design-md-measured">Zenn の記事</a>
 </td>
 </tr>
