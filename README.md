@@ -7,6 +7,10 @@ Product engineer in Tokyo. Frontend, design systems, and AI-assisted development
 
 [Zenn](https://zenn.dev/ait) · [X @AsagiriDesign](https://x.com/AsagiriDesign) · [Asagiri Design](https://agd.minim.ne.jp/)
 
+MUI の公式ドキュメントにコントリビュート。v9 で反映されなくなっていたデモの文字色を、12か所直しました。<br>
+Contributed to the MUI docs: fixed text colors in 12 places across the demos that had stopped applying in v9.<br>
+https://github.com/mui/material-ui/pull/50077
+
 ### 見て触れるもの
 
 <table>
